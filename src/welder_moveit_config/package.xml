@@ -6,7 +6,7 @@
   <description>
      An automatically generated package with all the configuration and launch files for using the welder with the MoveIt Motion Planning Framework
   </description>
-  <maintainer email="kolkemboi@gmail.com">Kemboi Cheruiyot</maintainer>
+  <maintainer email="kolkemboi@gmail.com">kol</maintainer>
 
   <license>BSD</license>
 
@@ -14,7 +14,7 @@
   <url type="bugtracker">https://github.com/ros-planning/moveit2/issues</url>
   <url type="repository">https://github.com/ros-planning/moveit2</url>
 
-  <author email="kolkemboi@gmail.com">Kemboi Cheruiyot</author>
+  <author email="kolkemboi@gmail.com">kol</author>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 

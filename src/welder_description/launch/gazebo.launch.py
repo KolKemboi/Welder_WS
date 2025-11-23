@@ -41,7 +41,7 @@ def generate_launch_description():
             ])
         ]),
         launch_arguments={
-            'pause': 'true'
+            'pause': 'false'
         }.items()
     )
 
@@ -72,7 +72,7 @@ def generate_launch_description():
 
     load_joint_trajectory_controller = ExecuteProcess(
         cmd=['ros2', 'control', 'load_controller', '--set-state',
-             'active', 'joint_trajectory_controller'],
+             'active', 'Welder_Arm_controller'],
         output='screen')
 
     return LaunchDescription([

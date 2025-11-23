@@ -3,14 +3,14 @@ controller_manager:
   ros__parameters:
     update_rate: 100  # Hz
 
-    Welder_group_controller:
+    Welder_Arm_controller:
       type: joint_trajectory_controller/JointTrajectoryController
 
 
     joint_state_broadcaster:
       type: joint_state_broadcaster/JointStateBroadcaster
 
-Welder_group_controller:
+Welder_Arm_controller:
   ros__parameters:
     joints:
       - joint_1
@@ -24,3 +24,8 @@ Welder_group_controller:
     state_interfaces:
       - position
       - velocity
+
+    trajectory_execution:
+      max_allowed_time: 400
+      allowed_start_tolerance: 0.1
+      allowed_execution_duration_scaling: 0.0
